@@ -1,0 +1,31 @@
+Test 1 : 1 most important topic 
+React Router : enabling linkage between pages in React application
+React Router is a library used in React applications to handle navigation between different pages without reloading the entire website. It allows developers to create multiple routes, display different components based on URLs. It commonly uses BrowserRouter, Routes, Route, Link, and useNavigate.
+
+Test 2 : 2 most important topics
+DOM: document object model (browser interaction)
+DOM is the bridge between React and the browser. It helps display components on the screen and updates the UI whenever data or changes occur.
+The objects can be accessed and the properties can be manipulated/updated with the help of methods/functions by a language like js.
+
+function : repeatedly used code
+is a reusable block of code used for performing a particular task,used for data processing and data transformation.It can have zero or more parameters.It has to be called for execution of statements inside a function
+
+Test: card and prop exercise
+App.jsx : write plan and how to do the job and then comment this section
+I know how to plan and responsive layout
+I how to create beautiful UI
+I how to create React APP
+I am a frontend developer
+
+Parent Box(controller) chuldren boxes,wrapper box and content boxes
+Position,external css ,internal css,inline css
+Flex,Grid,Media Query
+
+Button,Links ,dropdown,searchbox
+Cards
+Images,Carousal,Charts
+
+Component,props
+Combining components as per requirements
+Js functions:map,filter,sort,slice,reduce
+onClick handlers,onSubmit handlers,
